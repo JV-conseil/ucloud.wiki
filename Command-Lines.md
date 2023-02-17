@@ -31,7 +31,7 @@ bash run.sh
 
 ## Options
 
-```bash
+```txt
 clone           To clone a GitHub repo.
 delete          To erase the app.
 login           To login to GitHub.

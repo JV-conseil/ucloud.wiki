@@ -1,7 +1,7 @@
 <!-- markdownlint-disable MD026 MD033 MD041 -->
 
 <a href="https://cloud.sdu.dk/app/applications/overview/" target="_blank" title="UCloud">
-<img src="https://docs.cloud.sdu.dk/_static/logo_esc.svg" align="right" alt="UCloud" height="100" style="margin: 0px 0px 0px 0px">
+<img src="https://docs.cloud.sdu.dk/_static/logo_esc.svg" align="right" alt="UCloud" height="80" style="margin: 0px 0px 0px 0px">
 </a>
 
 [![Ubuntu 22.10](https://img.shields.io/badge/Ubuntu-22.10-brightgreen)](https://releases.ubuntu.com/kinetic/)

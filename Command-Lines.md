@@ -8,8 +8,6 @@ update          To update 'ucloud' script.
 start           To go back to the launching page.
 ```
 
-## Usage
-
 Clone the 'ucloud' repo at the root of your working folder
 
 ```bash

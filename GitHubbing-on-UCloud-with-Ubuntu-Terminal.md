@@ -4,9 +4,6 @@
 <img src="https://docs.cloud.sdu.dk/_static/logo_esc.svg" align="right" alt="UCloud" height="100" style="margin: 0px 0px 0px 0px">
 </a>
 
-<!-- omit in toc -->
-# GitHubbing on UCloud with Ubuntu Terminal
-
 [![Ubuntu 22.10](https://img.shields.io/badge/Ubuntu-22.10-brightgreen)](https://releases.ubuntu.com/kinetic/)
 [![Python 3.11.1](https://img.shields.io/badge/Python-3.11.1-green)](https://www.python.org/downloads/release/python-3111/)
 [![License BSD 3-Clause](https://img.shields.io/badge/License-BSD%203--Clause-blue.svg)](LICENSE)

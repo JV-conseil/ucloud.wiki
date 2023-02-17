@@ -48,15 +48,6 @@ cd ucloud
 
 ![The missing repo to start GitHubbing on UCloud with Ubuntu Terminal](https://user-images.githubusercontent.com/8126807/219773779-26b31233-79e3-495a-82bd-5699e3f9131e.gif)
 
-## Further Readings 📚
-
-- [UCloud][UCloud User Guide] User Guide.
-- [UCloud][UCloud Developer Guide] Developer Guide.
-- [Awesome Bash][Awesome Bash] A curated list of delightful Bash scripts and resources.
-- [The Ultimate Guide to Modularizing Bash Script Code][The Ultimate Guide to Modularizing Bash Script Code] by Shinichi Okada (medium.com).
-- [Shell Scripting for Beginners][Shell Scripting for Beginners – How to Write Bash Scripts in Linux] — How to Write Bash Scripts in Linux (freecodecamp.org).
-- [GitHub CLI][GitHub CLI manual] or gh, is a command-line interface to GitHub for use in your terminal or your scripts.
-
 <!-- Links -->
 
 [Awesome Bash]: https://github.com/awesome-lists/awesome-bash

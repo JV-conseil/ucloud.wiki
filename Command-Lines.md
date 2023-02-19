@@ -24,7 +24,7 @@ git clone https://github.com/JV-conseil/ucloud.git
 Execute the script
 
 ```bash
-cd /work/{working-folder}/ucloud/ucloud
+cd /work/{working-folder}/ucloud/github
 bash run.sh
 ```
 

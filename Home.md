@@ -33,7 +33,7 @@ ls -FGlAhp
 cd ucloud
 git pull
 
-cd ucloud
+cd gitHub
 . run.sh
 ```
 
